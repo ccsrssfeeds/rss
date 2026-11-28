@@ -41,16 +41,6 @@
     <Final>FINAL</Final>
   </Score>
   <Score>
-    <AwayTeam>James Kenan</AwayTeam>
-    <AwayScore>20</AwayScore>
-    <HomeTeam>Northeastern</HomeTeam>
-    <HomeScore>34</HomeScore>
-    <AwayLogo />
-    <HomeLogo />
-    <Date>Fri, 27 Nov 2026 00:00:00 -0500</Date>
-    <Final>FINAL</Final>
-  </Score>
-  <Score>
     <AwayTeam>ERHS</AwayTeam>
     <AwayScore>31</AwayScore>
     <HomeTeam>Whiteville</HomeTeam>
@@ -62,9 +52,9 @@
   </Score>
   <Score>
     <AwayTeam>Croatan</AwayTeam>
-    <AwayScore>70</AwayScore>
+    <AwayScore>64</AwayScore>
     <HomeTeam>SAHS</HomeTeam>
-    <HomeScore>72</HomeScore>
+    <HomeScore>65</HomeScore>
     <AwayLogo />
     <HomeLogo />
     <Date>Fri, 27 Nov 2026 00:00:00 -0500</Date>

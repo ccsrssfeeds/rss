@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/ccsrssfeeds/rss/main/football_scores_last7.xml</link>
     <description>Varsity high school football final scores for the Eastern North Carolina regional school list and Horry County, South Carolina, from the previous 7 calendar days, excluding today.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:45:16 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:02:46 -0500</lastBuildDate>
     <item>
       <title>11/27 — (#17) Rolesville 25 — Hoggard 30</title>
       <link>https://www.maxpreps.com/nc/football/scores/?date=11/27/2026&amp;mobile=1</link>
@@ -67,21 +67,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
     </item>
     <item>
-      <title>11/27 — James Kenan 20 — Northeastern 34</title>
-      <link>https://www.maxpreps.com/nc/football/scores/?date=11/27/2026&amp;mobile=1</link>
-      <description>Final: 11/27 — James Kenan 20 — Northeastern 34</description>
-      <awayTeam>James Kenan</awayTeam>
-      <awayScore>20</awayScore>
-      <homeTeam>Northeastern</homeTeam>
-      <homeScore>34</homeScore>
-      <awayLogo />
-      <homeLogo />
-      <awayImageUrl />
-      <homeImageUrl />
-      <guid isPermaLink="false">2026-11-27|james kenan|northeastern</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
-    </item>
-    <item>
       <title>11/27 — ERHS 31 — Whiteville 21</title>
       <link>https://www.maxpreps.com/nc/football/scores/?date=11/27/2026&amp;mobile=1</link>
       <description>Final: 11/27 — ERHS 31 — Whiteville 21</description>
@@ -97,13 +82,13 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
     </item>
     <item>
-      <title>11/27 — Croatan 70 — SAHS 72</title>
+      <title>11/27 — Croatan 64 — SAHS 65</title>
       <link>https://www.maxpreps.com/nc/football/scores/?date=11/27/2026&amp;mobile=1</link>
-      <description>Final: 11/27 — Croatan 70 — SAHS 72</description>
+      <description>Final: 11/27 — Croatan 64 — SAHS 65</description>
       <awayTeam>Croatan</awayTeam>
-      <awayScore>70</awayScore>
+      <awayScore>64</awayScore>
       <homeTeam>SAHS</homeTeam>
-      <homeScore>72</homeScore>
+      <homeScore>65</homeScore>
       <awayLogo />
       <homeLogo />
       <awayImageUrl />
