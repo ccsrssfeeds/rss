@@ -1,2 +1,53 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Scores />
+<Scores>
+  <Score>
+    <AwayTeam>(#22) Hoggard</AwayTeam>
+    <AwayScore>16</AwayScore>
+    <HomeTeam>(#1) Hough</HomeTeam>
+    <HomeScore>37</HomeScore>
+    <AwayLogo />
+    <HomeLogo />
+    <Date>Wed, 09 Dec 2026 00:00:00 -0500</Date>
+    <Final>FINAL</Final>
+  </Score>
+  <Score>
+    <AwayTeam>(#22) Hoggard</AwayTeam>
+    <AwayScore>16</AwayScore>
+    <HomeTeam>(#1) Hough</HomeTeam>
+    <HomeScore>37</HomeScore>
+    <AwayLogo />
+    <HomeLogo />
+    <Date>Tue, 08 Dec 2026 00:00:00 -0500</Date>
+    <Final>FINAL</Final>
+  </Score>
+  <Score>
+    <AwayTeam>(#22) Hoggard</AwayTeam>
+    <AwayScore>16</AwayScore>
+    <HomeTeam>(#1) Hough</HomeTeam>
+    <HomeScore>37</HomeScore>
+    <AwayLogo />
+    <HomeLogo />
+    <Date>Mon, 07 Dec 2026 00:00:00 -0500</Date>
+    <Final>FINAL</Final>
+  </Score>
+  <Score>
+    <AwayTeam>(#22) Hoggard</AwayTeam>
+    <AwayScore>16</AwayScore>
+    <HomeTeam>(#1) Hough</HomeTeam>
+    <HomeScore>37</HomeScore>
+    <AwayLogo />
+    <HomeLogo />
+    <Date>Sun, 06 Dec 2026 00:00:00 -0500</Date>
+    <Final>FINAL</Final>
+  </Score>
+  <Score>
+    <AwayTeam>(#22) Hoggard</AwayTeam>
+    <AwayScore>16</AwayScore>
+    <HomeTeam>(#1) Hough</HomeTeam>
+    <HomeScore>37</HomeScore>
+    <AwayLogo />
+    <HomeLogo />
+    <Date>Sat, 05 Dec 2026 00:00:00 -0500</Date>
+    <Final>FINAL</Final>
+  </Score>
+</Scores>

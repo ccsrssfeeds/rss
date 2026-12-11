@@ -5,6 +5,81 @@
     <link>https://raw.githubusercontent.com/ccsrssfeeds/rss/main/football_scores_last7.xml</link>
     <description>Varsity high school football final scores for the Eastern North Carolina regional school list and Horry County, South Carolina, from the previous 7 calendar days, excluding today.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:38:16 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:28:10 -0500</lastBuildDate>
+    <item>
+      <title>12/9 — (#22) Hoggard 16 — (#1) Hough 37</title>
+      <link>https://www.maxpreps.com/nc/football/scores/?date=12/9/2026&amp;mobile=1</link>
+      <description>Final: 12/9 — (#22) Hoggard 16 — (#1) Hough 37</description>
+      <awayTeam>(#22) Hoggard</awayTeam>
+      <awayScore>16</awayScore>
+      <homeTeam>(#1) Hough</homeTeam>
+      <homeScore>37</homeScore>
+      <awayLogo />
+      <homeLogo />
+      <awayImageUrl />
+      <homeImageUrl />
+      <guid isPermaLink="false">2026-12-09|hoggard|hough</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>12/8 — (#22) Hoggard 16 — (#1) Hough 37</title>
+      <link>https://www.maxpreps.com/nc/football/scores/?date=12/8/2026&amp;mobile=1</link>
+      <description>Final: 12/8 — (#22) Hoggard 16 — (#1) Hough 37</description>
+      <awayTeam>(#22) Hoggard</awayTeam>
+      <awayScore>16</awayScore>
+      <homeTeam>(#1) Hough</homeTeam>
+      <homeScore>37</homeScore>
+      <awayLogo />
+      <homeLogo />
+      <awayImageUrl />
+      <homeImageUrl />
+      <guid isPermaLink="false">2026-12-08|hoggard|hough</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>12/7 — (#22) Hoggard 16 — (#1) Hough 37</title>
+      <link>https://www.maxpreps.com/nc/football/scores/?date=12/7/2026&amp;mobile=1</link>
+      <description>Final: 12/7 — (#22) Hoggard 16 — (#1) Hough 37</description>
+      <awayTeam>(#22) Hoggard</awayTeam>
+      <awayScore>16</awayScore>
+      <homeTeam>(#1) Hough</homeTeam>
+      <homeScore>37</homeScore>
+      <awayLogo />
+      <homeLogo />
+      <awayImageUrl />
+      <homeImageUrl />
+      <guid isPermaLink="false">2026-12-07|hoggard|hough</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>12/6 — (#22) Hoggard 16 — (#1) Hough 37</title>
+      <link>https://www.maxpreps.com/nc/football/scores/?date=12/6/2026&amp;mobile=1</link>
+      <description>Final: 12/6 — (#22) Hoggard 16 — (#1) Hough 37</description>
+      <awayTeam>(#22) Hoggard</awayTeam>
+      <awayScore>16</awayScore>
+      <homeTeam>(#1) Hough</homeTeam>
+      <homeScore>37</homeScore>
+      <awayLogo />
+      <homeLogo />
+      <awayImageUrl />
+      <homeImageUrl />
+      <guid isPermaLink="false">2026-12-06|hoggard|hough</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>12/5 — (#22) Hoggard 16 — (#1) Hough 37</title>
+      <link>https://www.maxpreps.com/nc/football/scores/?date=12/5/2026&amp;mobile=1</link>
+      <description>Final: 12/5 — (#22) Hoggard 16 — (#1) Hough 37</description>
+      <awayTeam>(#22) Hoggard</awayTeam>
+      <awayScore>16</awayScore>
+      <homeTeam>(#1) Hough</homeTeam>
+      <homeScore>37</homeScore>
+      <awayLogo />
+      <homeLogo />
+      <awayImageUrl />
+      <homeImageUrl />
+      <guid isPermaLink="false">2026-12-05|hoggard|hough</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 -0500</pubDate>
+    </item>
   </channel>
 </rss>
